@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:acl:acl:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "attr-devel"
+    ],
+    "Requires": [
+      "attr",
+      "attr-devel",
+      "libacl = 2.3.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/acl@2.3.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1cb9cdece34a333eb2ac5934f20f215373cdf0b608d64e1048a1264b31f5300a",
+  "metadata_format": 2,
+  "package_dir": "acl",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/acl.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "acl-2.3.2.tar.xz",
+        "gost12": "f80bbb318ce76f3f64070a3b9343877f683d9f598d632af87cb4cb2aee268962",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "acl-2.3.2.tar.xz",
+        "remote_url": "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.xz",
+        "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd",
+        "size": 371680,
+        "token": "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.xz",
+        "wanted": "acl-2.3.2.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.3.2-1",
+    "gost12": "cfdc43e8b27d97095fe3707ac976d5317b9b5355c3e5f02741e07cab31846eef",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "acl",
+    "preprocessed_sha256": "b8f21444002249283f62361e998a04b7226d5e32b7ca7eb3d3bbece1510b582d",
+    "release": "1",
+    "sha256": "0ac8df120aef3764fbd497debad41ec628eed945a3adc47e8c792aba05d496fa",
+    "summary": "Utilities for managing Access Control Lists (ACLs) in the file system",
+    "url": "https://savannah.nongnu.org/projects/acl",
+    "version": "2.3.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.savannah.gnu.org",
+      "savannah.nongnu.org"
+    ]
+  }
+}

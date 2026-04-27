@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "acl-2.3.2.tar.xz",
+      "gost12": "f80bbb318ce76f3f64070a3b9343877f683d9f598d632af87cb4cb2aee268962",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "acl-2.3.2.tar.xz",
+      "remote_url": "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.xz",
+      "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd",
+      "size": 371680,
+      "token": "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.xz",
+      "wanted": "acl-2.3.2.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "acl",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.3.2-1",
+    "name": "acl",
+    "release": "1",
+    "version": "2.3.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "acl.spec",
+    "gost12": "cfdc43e8b27d97095fe3707ac976d5317b9b5355c3e5f02741e07cab31846eef",
+    "preprocessed_sha256": "b8f21444002249283f62361e998a04b7226d5e32b7ca7eb3d3bbece1510b582d",
+    "sha256": "0ac8df120aef3764fbd497debad41ec628eed945a3adc47e8c792aba05d496fa"
+  }
+}

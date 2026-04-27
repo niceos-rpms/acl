@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://savannah.nongnu.org/projects/acl"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "acl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "acl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.3.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0ac8df120aef3764fbd497debad41ec628eed945a3adc47e8c792aba05d496fa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1cb9cdece34a333eb2ac5934f20f215373cdf0b608d64e1048a1264b31f5300a"
+        }
+      ],
+      "purl": "pkg:rpm/acl@2.3.2-1",
+      "type": "library",
+      "version": "2.3.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd"
+        }
+      ],
+      "name": "acl-2.3.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "acl-2.3.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://savannah.nongnu.org/projects/acl"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "acl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "acl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.3.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0ac8df120aef3764fbd497debad41ec628eed945a3adc47e8c792aba05d496fa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1cb9cdece34a333eb2ac5934f20f215373cdf0b608d64e1048a1264b31f5300a"
+        }
+      ],
+      "purl": "pkg:rpm/acl@2.3.2-1",
+      "type": "library",
+      "version": "2.3.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
